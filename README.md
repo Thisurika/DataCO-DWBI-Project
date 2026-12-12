@@ -1,6 +1,6 @@
 # DataCo Smart Supply Chain — Data Warehousing and Business Intelligence
 
-## 1. Project Overview
+## 1. Project Overview..
 
 This project develops an end-to-end Data Warehousing and Business Intelligence (DWBI) solution using the DataCo Smart Supply Chain dataset. The main objective is to analyse supply-chain operations, sales, customers, products, shipping, and delivery performance to support better business decision-making.
 
